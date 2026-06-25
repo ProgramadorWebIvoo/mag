@@ -1,0 +1,117 @@
+.root {
+    composes: root from '../clickable.css';
+    --stroke: var(--venia-brand-color-1-700);
+    background: none;
+    border-color: rgb(var(--stroke));
+    border-radius: 16px;
+    border-style: solid;
+    border-width: 0;
+    color: rgb(var(--stroke));
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+    max-width: 100%;
+    /* min-width: 10rem; */
+    min-height: 2.5rem;
+    outline: none;
+    padding: 12px 16px;
+    /* text-transform: uppercase; */
+    transition-duration: 256ms;
+    transition-property: background-color, border-color, color;
+    transition-timing-function: var(--venia-global-anim-standard);
+}
+
+/* .root:hover {
+    --stroke: var(--venia-brand-color-1-800);
+}
+
+.root:focus {
+    box-shadow: -3px 3px rgb(var(--venia-brand-input-focus));
+}
+
+.root:active {
+    transition-duration: 128ms;
+    --stroke: var(--venia-brand-color-1-800);
+} */
+
+/**
+ * Some browsers retain the :hover state after a click, this ensures if a button becomes disabled after
+ * being clicked it will be visually disabled.
+ */
+.root:disabled,
+.root:hover:disabled {
+    pointer-events: none;
+    --stroke: var(--venia-global-color-gray-400);
+}
+
+.content {
+    align-items: center;
+    display: inline-grid;
+    gap: 0.35rem;
+    grid-auto-flow: column;
+    justify-content: center;
+    justify-items: center;
+}
+
+.content_dark {
+    align-items: center;
+    display: inline-grid;
+    gap: 0.35rem;
+    grid-auto-flow: column;
+    justify-content: center;
+    justify-items: center;
+    color: var(--venia-white);
+}
+
+/* derived classes */
+.root_lowPriority {
+    composes: root;
+    --stroke: var(--venia-global-color-gray-700);
+}
+
+.root_lowPriority:hover {
+    --stroke: var(--venia-global-color-gray-900);
+}
+
+.root_lowPriorityNegative {
+    composes: root_lowPriority;
+    --stroke: var(--venia-global-color-red-700);
+}
+
+.root_lowPriorityNegative:hover {
+    --stroke: var(--venia-global-color-red-800);
+}
+
+.root_normalPriority {
+    composes: root;
+    min-height: 48px;
+    height: auto;
+    background: rgb(var(--venia-global-color-green-700));
+    margin: 0 auto;
+    color: var(--venia-white);
+}
+
+.root_normalPriorityNegative {
+    composes: root_normalPriority;
+    --stroke: var(--venia-global-color-red-700);
+}
+
+.root_normalPriorityNegative:hover {
+    --stroke: var(--venia-global-color-red-800);
+}
+
+.root_highPriority {
+    composes: root;
+    background-color: rgb(var(--stroke));
+    color: rgb(var(--venia-global-color-gray-50));
+    box-shadow: 0px 4px 16px rgba(0, 168, 107, 0.2);
+}
+
+.root_highPriorityNegative {
+    composes: root_highPriority;
+    --stroke: var(--venia-global-color-red-700);
+}
+
+.root_highPriorityNegative:hover {
+    --stroke: var(--venia-global-color-red-800);
+}

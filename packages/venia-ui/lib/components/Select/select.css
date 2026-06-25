@@ -1,0 +1,48 @@
+.wrapper {
+    display: inline-grid;
+    grid-auto-flow: column;
+    grid-template-areas: 'input icon';
+    grid-template-columns: auto 2.25rem;
+    height: 2.25rem;
+}
+
+.input,
+.input_error {
+    composes: input from '../Field/field.css';
+    grid-area: input-start / input-start / input-end / icon-end;
+    padding-right: calc(2.25rem - 1px);
+}
+
+.input:disabled {
+    pointer-events: none;
+    color: rgb(var(--venia-global-color-gray-darker));
+}
+
+.input_error {
+    border-color: rgb(var(--venia-global-color-red-400));
+}
+
+.input_dark,
+.input_error_dark {
+    background: var(--venia-dark-input);
+    grid-area: input-start / input-start / input-end / icon-end;
+    padding-right: calc(2.25rem - 1px);
+    border: none;
+    border-radius: 16px;
+    color: var(--venia-white);
+    display: inline-flex;
+    flex: 0 0 100%;
+    font-size: 1rem;
+    min-height: 3rem;
+    height: auto;
+    margin: 0;
+    max-width: 100%;
+    padding: 8px 12px;
+    width: 100%;
+    -webkit-appearance: none;
+}
+
+.input_dark:focus,
+.input_error_dark:focus {
+    outline: none;
+}

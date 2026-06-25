@@ -1,0 +1,9 @@
+{
+    "environments": [
+        {
+            "name": "2.3.3-venia-cloud",
+            "description": "Magento 2.3.3 with Venia sample data installed",
+            "url": "https://nuweapp.com/"
+        }
+    ]
+}

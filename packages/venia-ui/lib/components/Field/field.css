@@ -1,0 +1,67 @@
+.root {
+    color: rgb(var(--venia-global-color-text));
+    display: grid;
+    align-content: start;
+    margin-bottom: 15px;
+}
+
+.label {
+    align-items: center;
+    display: flex;
+    font-size: 1rem;
+    justify-content: space-between;
+    line-height: 1.5rem;
+    /* padding: 0.5625rem 0.125rem; */
+    padding-bottom: 4px;
+    min-height: 2.125rem;
+    color: #707779;
+}
+
+.label_dark {
+    align-items: center;
+    display: flex;
+    font-size: 1rem;
+    justify-content: space-between;
+    line-height: 1.5rem;
+    padding-bottom: 4px;
+    min-height: 2.125rem;
+    color: var(--venia-white);
+}
+
+.input {
+    background: #F7F7F7;
+    border: none;
+    border-radius: 16px;
+    color: var(--venia-black);
+    display: inline-flex;
+    flex: 0 0 100%;
+    font-size: 1rem;
+    min-height: 3rem;
+    height: auto;
+    margin: 0;
+    max-width: 100%;
+    padding: 8px 12px;
+    width: 100%;
+    -webkit-appearance: none;
+}
+
+.input::placeholder {
+    color: #BCC1C3;
+}
+
+.input:focus {
+    outline: none;
+}
+
+.optional {
+    color: rgb(var(--venia-global-color-gray-700));
+    font-size: var(--venia-global-fontSize-100);
+    font-weight: var(--venia-global-fontWeight-normal);
+}
+
+@media (max-width: 960px) {
+    .label {
+        font-weight: var(--venia-global-fontWeight-normal);
+        font-size: 15px;
+    }
+}

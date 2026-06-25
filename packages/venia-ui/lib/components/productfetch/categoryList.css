@@ -1,0 +1,29 @@
+.root {
+    padding: 1rem;
+}
+
+.header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.title {
+    text-transform: uppercase;
+}
+
+.content {
+    display: grid;
+    grid-gap: 3rem 1rem;
+    grid-template-columns: repeat(auto-fit, 6rem);
+    justify-content: center;
+}
+@media (max-width: 960px) {
+    .root {
+        padding: 0;
+    }
+    .content {
+        display: flex;
+        flex-direction: column;
+        grid-gap: 0;
+    }
+}

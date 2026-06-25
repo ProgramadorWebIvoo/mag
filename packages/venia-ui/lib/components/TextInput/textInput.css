@@ -1,0 +1,46 @@
+.input {
+    composes: input from '../Field/field.css';
+}
+
+.input_dark,
+.input_error_dark {
+    background: var(--venia-dark-input);
+    border: none;
+    border-radius: 16px;
+    color: var(--venia-white);
+    display: inline-flex;
+    flex: 0 0 100%;
+    font-size: 1rem;
+    min-height: 3rem;
+    height: auto;
+    margin: 0;
+    max-width: 100%;
+    padding: 8px 12px;
+    width: 100%;
+    -webkit-appearance: none;
+}
+
+.input_dark::placeholder {
+    color: var(--venia-white);
+}
+
+
+.input_dark:focus {
+    outline: none;
+}
+
+.input:disabled {
+    color: rgb(var(--venia-global-color-gray-darker));
+    opacity: 1;
+}
+
+.input_dark:disabled {
+    color: var(--venia-white);
+    opacity: 1;
+}
+
+.input_error,
+.input_error_dark {
+    composes: input from '../Field/field.css';
+    border-color: rgb(var(--venia-global-color-red-400));
+}

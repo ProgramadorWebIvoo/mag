@@ -1,0 +1,32 @@
+.root {
+    display: grid;
+    gap: 0.5rem 1.5rem;
+    grid-template-columns: 1fr;
+}
+
+/*
+ *  Desktop-specific styles.
+ */
+
+
+
+
+.editCustomerName,
+.editCustomerCity {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+@media (max-width: 525px) {
+
+    .editCustomerName,
+    .editCustomerCity {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.editCustomerCity>div {
+    grid-area: initial;
+}

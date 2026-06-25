@@ -1,0 +1,127 @@
+:global(.expired-notice ){
+    text-align: center;
+    padding: 2rem;
+    border: 1px solid #ebebeb;
+    border-radius: 0.25rem;
+    margin: 0.5rem;
+  }
+
+  :global(.expired-notice > span ){
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: red;
+  }
+
+  :global(.expired-notice > p) {
+    font-size: 1.5rem;
+  }
+
+
+
+  :global(.show-counter .countdown-section) {
+    display: flex;
+  }
+
+  :global(.show-counter .countdown) {
+    line-height: 1.25rem;
+    padding: 0 0.75rem 0 0.75rem;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  :global(.show-counter .countdown:first-child) {
+    padding-left: 0;
+  }
+
+  :global(.show-counter .countdown.danger) {
+    color: #ff0000;
+  }
+
+  :global(.show-counter .countdown > p) {
+    margin: 0;
+  }
+
+  :global(.show-counter .countdown > span ){
+    text-transform: uppercase;
+    font-size: 18px;
+    line-height: 1.3;
+  }
+  :global(.sales-widget-content){
+    padding: 20px 30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+  }
+  :global(.sales-widget-content .sales-url) {
+    display: grid;
+    grid-template-columns: 120px auto;
+    max-width: var(--venia-global-maxWidth);
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  :global(.sales-widget-content .sales-url .sales-icon) {
+    max-width: 100%;
+    margin: auto;
+  }
+
+  :global(.sales-widget-content .sales-url .sales-label) {
+    font-size: 30px;
+    line-height: 40px;
+    color: #F7F7F7;
+    font-family: var(--venia-global-fontFamily-sansSerif);
+    font-weight: var(--venia-global-fontWeight-bold);
+  }
+
+  :global(.sales-label-wrap){
+    display: grid;
+    grid-template-columns: auto 32px;
+    align-items: center;
+  }
+
+  :global(.sales-widget-content .sales-url .sales-widget-right) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  :global(.sales-widget-content .sales-url .sales-widget-right .show-counter) {
+    display: grid;
+    grid-template-columns: 155px auto;
+    align-items: center;
+    margin-top: 16px;
+  }
+
+  @media (max-width: 960px) {
+    :global(.sales-widget-content) {
+        padding: 20px 20px;
+        border-radius: 36px;
+        margin: 15px 15px;
+    }
+    :global(.sales-widget-content .sales-url) {
+        grid-template-columns: 80px auto;
+        padding: 0;
+    }
+    :global(.show-counter .countdown > span) {
+        font-size: 15px;
+    }
+
+    :global(.sales-widget-content .sales-url .sales-label) {
+        font-size: 20px;
+        line-height: 1.3;
+    }
+    :global(.show-counter .countdown) {
+        padding: 0 2px;
+    }
+    :global(.sales-widget-content .sales-url .sales-widget-right .show-counter) {
+        grid-template-columns: 100px auto;
+        margin-top: 6px;
+    }
+    :global(.sales-widget-content .sales-url .sales-widget-right) {
+        padding-left: 10px;
+        padding-right: 0px;
+    }
+  }
+

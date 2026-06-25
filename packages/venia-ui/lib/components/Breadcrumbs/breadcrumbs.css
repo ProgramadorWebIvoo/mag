@@ -1,0 +1,50 @@
+.root {
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.root:has(a) {
+    background: #ededed;
+    padding: 10px;
+    height: 48px;
+}
+
+.text {
+    padding: 0.25rem;
+    text-decoration: none;
+}
+
+.divider {
+    composes: text;
+}
+
+.link {
+    composes: text;
+}
+
+.link_dark,
+.divider_dark,
+.currentCategory_dark,
+.text_dark {
+    composes: text;
+    color: var(--venia-black);
+}
+
+.currentCategory {
+    composes: text;
+}
+
+
+@media (max-width: 767px) {
+    .root:has(a) {
+        background: #ededed;
+        padding: 10px;
+        line-height: 16px;
+        height: 60px;
+        font-size: 14px;
+        gap: 5px;
+    }
+}

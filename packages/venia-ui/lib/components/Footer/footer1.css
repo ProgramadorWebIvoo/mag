@@ -1,0 +1,62 @@
+.root,
+.root_dark {
+    display: grid;
+    grid-template-areas:
+        'links'
+        'brand';
+    grid-template-columns: 100%;
+    margin: 0 auto;
+    /* row-gap: 4rem; */
+    width: 100%;
+}
+
+.root {
+    color: rgb(var(--venia-global-color-gray-700));
+}
+
+.root_dark {
+    color: rgb(var(--venia-global-color-gray-200));
+}
+
+.linkItem a {
+    transition: all 0.15s ease-in-out;
+}
+
+.root .linkItem a {
+    color: var(--venia-black);
+}
+
+.root_dark .linkItem a {
+    color: rgb(var(--venia-global-color-gray-200));
+}
+
+.linkItem a:hover {
+    color: #00A86B;
+    font-weight: 600;
+}
+
+.links {
+    margin-top: 20px;
+}
+
+.linkGroup {
+    align-content: start;
+    display: grid;
+    gap: 1em;
+}
+
+.callout {
+    justify-self: center;
+}
+
+@media (max-width: 960px) {
+    .root {
+        grid-template-areas: 'links' 'brand';
+        max-width: 960px;
+    }
+
+    .links {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    }
+}

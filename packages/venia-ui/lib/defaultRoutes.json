@@ -1,0 +1,104 @@
+[
+    {
+        "name": "AccountInformationPage",
+        "pattern": "/account-information",
+        "exact": true,
+        "path": "../AccountInformationPage"
+    },
+    {
+        "name": "My Account",
+        "pattern": "/my-account",
+        "exact": true,
+        "path": "../MyAccountMobile"
+    },
+    {
+        "name": "AddressBook",
+        "pattern": "/address-book",
+        "exact": true,
+        "path": "../AddressBookPage"
+    },
+    {
+        "name": "Cart",
+        "pattern": "/cart",
+        "exact": true,
+        "path": "../CartPage"
+    },
+    {
+        "name": "CheckoutPage",
+        "pattern": "/checkout",
+        "exact": true,
+        "path": "../CheckoutPage"
+    },
+    {
+        "name": "CommunicationsPage",
+        "pattern": "/communications",
+        "exact": true,
+        "path": "../CommunicationsPage"
+    },
+    {
+        "name": "CreateAccountPage",
+        "pattern": "/create-account",
+        "exact": true,
+        "path": "../CreateAccountPage"
+    },
+    {
+        "name": "OrderHistory",
+        "pattern": "/order-history",
+        "exact": true,
+        "path": "../OrderHistoryPage"
+    },
+    {
+        "name": "DeleteAccount",
+        "pattern": "/account-delete",
+        "exact": true,
+        "path": "../DeleteAccount"
+    },
+    {
+        "name": "Reset Password",
+        "pattern": "/customer/account/createPassword",
+        "exact": true,
+        "path": "../MyAccount/ResetPassword"
+    },
+    {
+        "name": "SavedPayments",
+        "pattern": "/saved-payments",
+        "exact": true,
+        "path": "../SavedPaymentsPage"
+    },
+    {
+        "name": "Search",
+        "pattern": "/search.html",
+        "exact": true,
+        "path": "../../RootComponents/Search"
+    },
+    {
+        "name": "WishlistPage",
+        "pattern": "/wishlistpage",
+        "exact": true,
+        "path": "../WishlistPage"
+    },
+    {
+        "name": "MyLastOrder",
+        "pattern": "/my-last-order",
+        "exact": true,
+        "path": "../MyLastOrderPage"
+    },
+    {
+        "name": "MyProduct",
+        "pattern": "/my-product",
+        "exact": true,
+        "path": "../MyOrderPage"
+    },
+    {
+        "name": "Contact us",
+        "pattern": "/contactus",
+        "exact": true,
+        "path": "../ContactPage"
+    },
+    {
+        "name": "searchpage",
+        "pattern": "/searchpage",
+        "exact": true,
+        "path": "../../components/searchpagecategory/searchpagescreen"
+    }
+]

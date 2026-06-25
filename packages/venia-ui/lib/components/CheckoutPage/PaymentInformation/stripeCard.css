@@ -1,0 +1,16 @@
+.paymentButton {
+    margin-right: 20px;
+    border: none;
+    background: #00a86b;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.stripeWrapper {
+    margin-top: 15px;
+    margin-left: 10px;
+}

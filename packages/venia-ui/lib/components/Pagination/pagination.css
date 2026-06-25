@@ -1,0 +1,17 @@
+.root {
+    display: grid;
+    gap: 0.625rem;
+    grid-auto-columns: minmax(2rem, auto);
+    grid-auto-flow: column;
+    justify-content: end;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+@media (max-width: 525px) {
+    .root {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,26 @@
+.submenuColumn {
+    max-width: 235px;
+    padding: 25px 10px 0;
+}
+
+.heading {
+    font-weight: 600;
+}
+
+.link {
+    white-space: nowrap;
+}
+
+.link:hover,
+.link:focus,
+.linkActive {
+    color: #00a86b;
+}
+
+.submenuChild {
+    margin-top: 21px;
+}
+
+.submenuChildItem {
+    margin-bottom: 12px;
+}

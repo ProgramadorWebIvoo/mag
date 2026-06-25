@@ -1,0 +1,149 @@
+.root {
+    --content-width: 22.5rem;
+
+    height: 0;
+    overflow: visible;
+    left: -100vw;
+    opacity: 0;
+    position: absolute;
+    top: 100%;
+    transition: opacity 192ms var(--venia-global-anim-out),
+        visibility 192ms var(--venia-global-anim-out),
+        /* Adding delay to move container off the screen after previous transitions happened */
+            left 0s 192ms;
+    visibility: hidden;
+    width: calc(100vw - 2rem);
+    /* max-width wider than header to let dropdown to move left on wider screens while still staying near the trigger */
+    max-width: calc(
+        var(--venia-global-maxWidth) + var(--content-width) * 2 - 8rem
+    );
+    z-index: 3;
+    transform: translate3d(-50%, 0, 0);
+}
+
+.root_open {
+    composes: root;
+    left: 0;
+    opacity: 1;
+    transition: opacity 224ms var(--venia-global-anim-in),
+        visibility 224ms var(--venia-global-anim-in), left 0s;
+    visibility: visible;
+    right: 0;
+    margin: auto;
+    width: 100%;
+    transform: initial;
+}
+
+.contents {
+    border-radius: 1px;
+    box-shadow: 0 1px 6px rgb(var(--venia-global-color-gray-900) / 0.2);
+    display: grid;
+    /* These heights may change based on PWA-605 and should be based on 1.5 and 2.5 visible items. */
+    min-height: 20rem;
+    max-height: 35rem;
+    overflow: hidden;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    transform: translate3d(0, -8px, 0);
+    transition-duration: 192ms;
+    transition-property: transform;
+    transition-timing-function: var(--venia-global-anim-out);
+    width: var(--content-width);
+}
+
+.contents_dark {
+    composes: contents;    
+}
+
+.contents_open,
+.contents_open_dark 
+ {
+    composes: contents;
+    width: 100%;
+    max-width: 1200px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    transform: translate3d(0, 0, 0);
+    transition-duration: 224ms;
+    transition-timing-function: var(--venia-global-anim-in);
+    overflow-y: auto;
+}
+
+.contents_open {
+    background-color: rgb(var(--venia-global-color-background));
+}
+
+.contents_open_dark {
+    background-color: rgb(var(--venia-global-color-dark-200));
+}
+
+.header {
+    align-items: center;
+    border-bottom: 2px solid rgb(var(--venia-global-color-gray-100));
+    display: grid;
+    font-size: var(--venia-global-typography-heading-XS-fontSize);
+    font-weight: 600;
+    grid-template-columns: 1fr auto;
+    line-height: var(--venia-global-typography-heading-lineHeight);
+    margin: 0 1rem;
+    padding: 1rem 0.5rem 0.5rem;
+    row-gap: 1rem;
+}
+
+.body {
+    max-height: 25rem;
+    min-height: 10rem;
+    overflow-y: scroll;
+    padding: 1.5rem;
+}
+
+.footer {
+    align-items: center;
+    border-top: 2px solid rgb(var(--venia-global-color-gray));
+    display: grid;
+    gap: 0.5rem;
+    font-size: var(--venia-typography-body-S-fontSize);
+    justify-items: center;
+    line-height: var(--venia-typography-body-lineHeight);
+    margin: 0 1rem;
+    min-height: 3rem;
+    overflow: hidden;
+    padding: 1rem;
+}
+
+.menuCategory {
+    padding: 32px 24px;
+    position: relative;
+}
+/* .menuCategory::after {
+    content: "";
+    position: fixed;
+    left: 0;
+    top: 80px;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(36,43,45,0.65);
+} */
+.menuCategory nav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 32px;
+}
+.menuCategory nav a {
+    display: flex;
+    align-items: center;
+}
+
+.menuCategory nav ul a {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+@media (max-width: 1200px) {
+    .menuCategory nav {
+        grid-template-columns: repeat(3,1fr);
+    }
+}

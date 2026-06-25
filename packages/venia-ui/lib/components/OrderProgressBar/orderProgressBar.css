@@ -1,0 +1,27 @@
+.root {
+    column-gap: 0.25rem;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-rows: 6px;
+}
+
+.step {
+    background-color: rgb(var(--venia-global-color-gray-dark));
+}
+
+.step_completed {
+    background-color: rgb(var(--venia-brand-color-1-700));
+}
+
+.step_cancelled {
+    background-color: rgb(var(--venia-global-color-pink-600)); /* pink: '#DE0F59'  */
+}
+
+.step_readytoship {
+    background-color: rgb(var(--venia-global-color-orange-800)); /* DarkOrange: '#FF8C00' */
+}
+
+.step_processing, .step_pending {
+    background-color: rgb(var(--venia-global-color-orange-600)); /* Orange: '#F8B200' ; */
+}
+

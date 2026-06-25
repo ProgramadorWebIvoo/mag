@@ -1,0 +1,33 @@
+.bottomroot,
+.bottomroot_dark {
+    max-width: 100%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    z-index: 4;
+}
+
+.bottomroot {
+    background-color: rgb(var(--venia-global-color-gray-50));
+}
+
+.bottomroot_dark {
+    background-color: rgb(var(--venia-global-color-background-dark));
+}
+
+.bottomroot a,
+.bottomroot_dark a {
+    text-align: center;
+    padding: 14px 0;
+}
+
+.miniCart {
+    margin-left: 25%;
+    display: block;
+    padding: 0;
+    position: relative
+}

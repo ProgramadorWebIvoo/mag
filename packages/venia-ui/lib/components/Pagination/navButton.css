@@ -1,0 +1,16 @@
+.root {
+    composes: root from './tile.css';
+}
+
+.root_dark {
+    composes: root_dark from './tile.css';
+}
+
+.icon {
+    composes: root from '../Icon/icon.css';
+}
+
+.icon_disabled {
+    composes: icon;
+    --stroke: rgb(var(--venia-global-color-text-hint));
+}

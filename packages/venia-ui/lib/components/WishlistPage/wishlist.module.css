@@ -1,0 +1,47 @@
+.root {}
+
+.header {
+    display: flex;
+    /* grid-template-columns: 1fr auto auto; */
+    align-items: center;
+    justify-content: end;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.itemsCountContainer {
+    background-color: #F7F7F7;
+    border-radius: 16px;
+    margin-right: 20px;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+.itemsCountContainer_dark {
+    color: var(--venia-black);
+    background-color: #F7F7F7;
+    border-radius: 16px;
+    margin-right: 20px;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+@media (max-width: 799px) {
+    .header {}
+}
+
+.loadMore {
+    composes: root_lowPriority from '../Button/button.module.css';
+    background: rgb(var(--venia-global-color-green-700));
+    color: var(--venia-white);
+    box-shadow: 0px 4px 16px rgba(0, 168, 107, 0.2);
+    border-radius: 16px;
+    border: 0;
+}
+
+.loadmorewrap {
+    display: grid;
+    justify-content: center;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}

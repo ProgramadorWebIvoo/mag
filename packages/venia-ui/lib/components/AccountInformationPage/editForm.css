@@ -1,0 +1,94 @@
+.root {
+    display: grid;
+    gap: 0.5rem 1.5rem;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+}
+
+.field {
+    grid-column-end: span 2;
+}
+
+.email,
+.passwordLabel {
+    composes: field;
+}
+
+.profileImage {
+    width: 80px;
+}
+
+.buttons {
+    composes: field;
+    display: grid;
+    gap: 1rem;
+    grid-auto-flow: column;
+    justify-self: center;
+    padding: 1rem;
+}
+
+.changePasswordButtonContainer {
+    padding-top: 1rem;
+}
+
+.imageprofile {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    position: relative;
+}
+
+.uploadFileType {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    opacity: 0;
+    top: 0;
+    left: 50%;
+    margin-left: -40px;
+}
+
+.editIco {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(var(--venia-brand-color-1-700));
+    top: 44px;
+    position: absolute;
+    left: 50%;
+    margin-left: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4NCiAgICA8cGF0aCBkPSJNNDEwLjMgMjMxbDExLjMtMTEuMy0zMy45LTMzLjktNjIuMS02Mi4xTDI5MS43IDg5LjhsLTExLjMgMTEuMy0yMi42IDIyLjZMNTguNiAzMjIuOWMtMTAuNCAxMC40LTE4IDIzLjMtMjIuMiAzNy40TDEgNDgwLjdjLTIuNSA4LjQtLjIgMTcuNSA2LjEgMjMuN3MxNS4zIDguNSAyMy43IDYuMWwxMjAuMy0zNS40YzE0LjEtNC4yIDI3LTExLjggMzcuNC0yMi4yTDM4Ny43IDI1My43IDQxMC4zIDIzMXpNMTYwIDM5OS40bC05LjEgMjIuN2MtNCAzLjEtOC41IDUuNC0xMy4zIDYuOUw1OS40IDQ1MmwyMy03OC4xYzEuNC00LjkgMy44LTkuNCA2LjktMTMuM2wyMi43LTkuMXYzMmMwIDguOCA3LjIgMTYgMTYgMTZoMzJ6TTM2Mi43IDE4LjdMMzQ4LjMgMzMuMiAzMjUuNyA1NS44IDMxNC4zIDY3LjFsMzMuOSAzMy45IDYyLjEgNjIuMSAzMy45IDMzLjkgMTEuMy0xMS4zIDIyLjYtMjIuNiAxNC41LTE0LjVjMjUtMjUgMjUtNjUuNSAwLTkwLjVMNDUzLjMgMTguN2MtMjUtMjUtNjUuNS0yNS05MC41IDB6bS00Ny40IDE2OGwtMTQ0IDE0NGMtNi4yIDYuMi0xNi40IDYuMi0yMi42IDBzLTYuMi0xNi40IDAtMjIuNmwxNDQtMTQ0YzYuMi02LjIgMTYuNC02LjIgMjIuNiAwczYuMiAxNi40IDAgMjIuNnoiIGZpbGw9IiNmZmYiLz4NCjwvc3ZnPg==');
+    background-size: 15px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.editIco svg {
+    width: 18px;
+    display: block;
+}
+
+.errorText {
+    text-align: center;
+    color: red;
+}
+
+
+@media (max-width: 960px) {
+
+    .firstname,
+    .lastname,
+    .password,
+    .phone,
+    .citizen_id,
+    .phone_pincode,
+    .newPassword {
+        /*grid-column: 1 / span 2;*/
+        display: block;
+    }
+
+
+}

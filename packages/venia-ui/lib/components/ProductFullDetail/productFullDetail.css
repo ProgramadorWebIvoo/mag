@@ -1,0 +1,525 @@
+/* @media (min-width: 1024px) {
+    .root {
+        align-items: start;
+        display: grid;
+        grid-auto-flow: row;
+        grid-template-areas:
+            'images title'
+            'images errors'
+            'images options'
+            'images quantity'
+            'images cart'
+            'images .';
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(5, min-content) 1fr [fold];
+        padding: 48px 0;
+    }
+} */
+.whatsapp{
+    --content-width: 22.5rem;
+    height: 0;
+    overflow: visible;
+    left: -100vw;
+    opacity: 0;
+    position: absolute;
+    top: 100%;
+    transition: opacity 192ms var(--venia-global-anim-out),
+        visibility 192ms var(--venia-global-anim-out),
+        /* Adding delay to move container off the screen after previous transitions happened */
+            left 0s 192ms;
+    visibility: hidden;
+    width: calc(100vw - 2rem);
+    /* max-width wider than header to let dropdown to move left on wider screens while still staying near the trigger */
+    max-width: calc(
+        var(--venia-global-maxWidth) + var(--content-width) * 2 - 8rem
+    );
+    z-index: 3;
+    transform: translate3d(-50%, 0, 0);
+}
+.whatsapp_open{
+    composes: whatsapp;
+    left: 0;
+    opacity: 1;
+    transition: opacity 224ms var(--venia-global-anim-in),
+        visibility 224ms var(--venia-global-anim-in), left 0s;
+    visibility: visible;
+    margin: auto;
+    width: 100%;
+    transform: initial;
+}
+.productDetailBody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 48px 0;
+}
+
+.section {
+    border-color: rgb(var(--venia-global-color-border));
+    border-style: solid;
+    border-width: 0 0 1px;
+    margin: 0 1.5rem;
+    padding: 1.5rem 0;
+}
+
+.sectionTitle {
+    align-items: center;
+    display: flex;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+}
+
+.title {
+    align-items: center;
+    display: block;
+    grid-area: title;
+    grid-gap: 1rem;
+    grid-template-columns: 1fr max-content;
+    line-height: 1.5;
+}
+
+.productName {
+    font-size: 44px;
+    line-height: 40px;
+    color: #242b2d;
+    letter-spacing: -0.01em;
+    font-weight: 700;
+}
+
+.productPrice {
+    display: flex;
+    font-size: 30px;
+    line-height: 40px;
+    margin-top: 32px;
+    letter-spacing: -0.01em;
+}
+
+.regularPrice {
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.finalPrice {
+    color: red;
+    font-weight: 700;
+}
+
+.options {
+    grid-area: options;
+}
+
+.formErrors {
+    composes: section;
+    grid-area: errors;
+}
+
+.quantityTitle {
+    composes: title from '../../components/ProductOptions/option.css';
+}
+
+.cartActions {
+    align-items: center;
+    display: flex;
+    grid-area: cart;
+    justify-content: start;
+    margin-top: 24px;
+    gap: 24px;
+}
+
+.cartActions button {
+    background: #00a86b;
+    box-shadow: 0px 4px 16px rgba(0, 168, 107, 0.2);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 10px;
+    height: 48px;
+    color: #fff;
+}
+
+.related {
+    composes: section;
+    border-bottom-width: 0;
+    grid-column: 1 / span 2;
+}
+
+.relatedTitle {
+    composes: sectionTitle;
+}
+
+.quantityRoot {
+    composes: root from '../CartPage/ProductListing/quantity.css';
+    grid-template-columns: auto 4rem auto;
+    justify-content: start;
+}
+
+.MyListElement1 {
+    list-style-type: disc;
+    min-height: 20px;
+    margin-bottom: 2px;
+    margin-left: 20px;
+}
+
+.MyListElement1_dark {
+    list-style-type: disc;
+    min-height: 20px;
+    margin-bottom: 2px;
+    margin-left: 20px;
+    color: var(--venia-white);
+}
+
+.descTitle {
+    margin-right: 10px;
+}
+
+.MyListElementspan1 {
+    font-size: 13px;
+}
+
+.flexitem {
+    float: left;
+    padding-left: 20px;
+    align-items: center;
+}
+
+.button1 {
+    background-color: rgb(var(--venia-brand-color-1-700));
+    width: 100px, 100px !important;
+    border-radius: 10px;
+}
+
+.flexitemtext {
+    min-width: 200px;
+    float: left;
+    padding-left: 20px;
+    align-items: center;
+}
+
+.flexitembutton {
+    vertical-align: middle;
+    margin-bottom: 60px;
+}
+
+.cartWrap {
+    display: flex;
+    align-items: center;
+    margin-top: 24px;
+    gap: 24px;
+}
+
+.quantity {
+    flex: auto;
+    max-width: 200px;
+}
+
+.quantity h2 {
+    display: none;
+}
+
+.quantityRoot {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    gap: 10px;
+    background: #ededed;
+    border-radius: 16px;
+    height: 48px;
+    color: #242b2d;
+}
+
+.quantityRoot>span {
+    display: block;
+    height: auto;
+    color: #242b2d;
+}
+
+.quantityRoot input {
+    background: transparent;
+    padding: 0;
+    border: 0;
+    height: auto;
+}
+
+.quantityRoot button {
+    min-width: 24px;
+    min-height: 24px;
+    height: auto;
+    width: auto;
+    background: transparent;
+    border: 0;
+    color: #242b2d;
+}
+
+.quantityRoot button svg {
+    fill: #242b2d;
+    stroke: #242b2d;
+}
+
+.wishlistContent button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.imageCarousel {
+    grid-area: images;
+    grid-column: 1 / 2;
+    grid-row: 1 / fold;
+    margin: 0 auto;
+    max-width: 640px;
+}
+
+@media (min-width: 1024px) {
+    .imageCarousel {
+        margin: 0;
+        max-width: 800px;
+    }
+}
+
+.tabTitle {
+    color: rgb(var(--venia-brand-color-1-700));
+}
+
+.tabTitle button {
+    padding-left: 0;
+    padding-right: 0;
+    min-width: initial;
+}
+
+.tabTitle>div>div {
+    gap: 24px;
+}
+
+.productDetailContent,
+.productDescriptionContent {
+    margin-top: 10px;
+    color: #707779;
+}
+
+.productTabs {
+    margin-bottom: 10px;
+}
+
+.productDescriptionContent h1,
+.productDescriptionContent h2,
+.productDescriptionContent h3,
+.productDescriptionContent h4,
+.productDescriptionContent h5,
+.productDescriptionContent h6 {
+    margin-bottom: 15px;
+}
+
+.relatedProduct {
+    margin-top: 76px;
+}
+
+.relatedProduct h2 {
+    font-size: 32px;
+    line-height: 30px;
+    margin-bottom: 24px;
+    font-weight: 700;
+}
+
+.detailsTitle {
+    align-items: center;
+    display: flex;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.relatedItemsWrapper {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.flexcontainer {
+    display: flex;
+    gap: 16px;
+}
+
+.flexcontainer a {
+    display: flex;
+    gap: 16px;
+}
+
+.flexcontainer a .flexitem {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: self-start;
+    gap: 16px;
+    min-width: 90px;
+}
+
+.flexcontainer a .flexitem img {
+    border-radius: 16px;
+    height: 90px;
+}
+
+.flexcontainer a .flexitem .productPrice {
+    font-size: 14px;
+    line-height: 16px;
+    margin: 0;
+}
+
+.flexcontainer button {
+    min-width: 40px;
+    max-width: 65px;
+    position: relative;
+    margin: 0;
+}
+
+.flexcontainer button>div {
+    position: initial;
+    display: flex;
+    align-items: center;
+}
+
+.flexcontainer button img {
+    position: initial;
+    width: 100%;
+}
+
+.similarProduct .flexcontainer {
+    display: grid;
+    gap: 16px;
+    row-gap: 30px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.similarProduct .flexcontainer .flexitem {
+    float: none;
+    width: 100%;
+}
+
+.similarProduct .flexcontainer .flexitem>div {
+    width: 100%;
+    background: #f6f6f6;
+    max-height: 288px;
+    min-height: 288px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.similarProduct .flexcontainer .flexitem img {
+    width: auto;
+    object-fit: cover;
+    height: auto;
+    position: initial;
+    max-width: 100%;
+    max-height: 288px;
+}
+
+.similarProduct .flexcontainer .flexitem img[loading='eager'] {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+}
+
+.similarProduct .flexcontainer .flexitem h3 {
+    font-weight: normal;
+}
+
+.similarProduct .flexcontainer .flexitem p {
+    font-weight: 700;
+}
+
+.similarProduct .productItemsDetails {
+    position: relative;
+}
+
+.similarProduct .productItemsDetails .actionsContainer {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.similarProduct .productItemsDetails .actionsContainer button {
+    min-width: auto;
+}
+
+.cartActions .addToCart:disabled {
+    opacity: 0.7;
+}
+
+.cartActions .addTocheckout:disabled {
+    opacity: 0.7;
+}
+
+@media (max-width: 767px) {
+    .productDetailBody {
+        grid-template-columns: 1fr;
+    }
+
+    .imageCarousel {
+        margin: 0;
+        max-width: 100%;
+    }
+
+    .productName {
+        font-size: 24px;
+        line-height: 36px;
+        letter-spacing: -0.005em;
+    }
+}
+
+@media (max-width: 767px) {
+    .relatedProduct h2 {
+        font-size: 24px;
+        line-height: 36px;
+        margin-bottom: 16px;
+        letter-spacing: -0.005em;
+    }
+
+    .cartActions {
+        flex-direction: column;
+    }
+
+    .cartActions button {
+        width: 100%;
+    }
+
+    .similarProduct .flexcontainer {
+        gap: 7px;
+        overflow: auto hidden;
+        padding-bottom: 20px;
+    }
+
+    .similarProduct .flexcontainer .flexitem>div {
+        min-width: 160px;
+        min-height: 160px;
+        height: auto;
+    }
+
+    .similarProduct .flexcontainer .flexitem h3 {
+        letter-spacing: 0.02em;
+        line-height: 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 959px) {
+    .relatedItemsWrapper {
+        grid-template-columns: 1fr;
+    }
+}

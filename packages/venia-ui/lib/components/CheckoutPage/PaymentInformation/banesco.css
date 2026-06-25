@@ -1,0 +1,70 @@
+.root {
+    padding-top: 1.125rem;
+    margin-left: 10px;
+}
+
+.title {
+    font-weight: var(--venia-global-fontWeight-semibold);
+}
+
+.mailingAddressTitle {
+    font-weight: var(--venia-global-fontWeight-semibold);
+    padding-top: 1rem;
+}
+
+.note {
+    padding: 1rem 0;
+}
+
+.formatAddress {
+    padding: 0.5rem 0;
+}
+
+.addressLine {
+    display: block;
+    padding-bottom: 0.5rem;
+}
+
+.uploadErrors {
+    display: grid;
+    gap: 0.5em;
+    color: rgb(var(--venia-global-color-error));
+}
+
+.input[type='file']::file-selector-button {
+    margin-right: 20px;
+    border: none;
+    background: #00a86b;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.input[type='file']::file-selector-button:hover {
+    background: #016d45;
+}
+
+.inputDisable[type='file']::file-selector-button {
+    margin-right: 20px;
+    border: none;
+    background: #87cfb5;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.button {
+    color: #00a86b;
+    margin-left: 20px;
+}
+
+.disableButton {
+    color: #adafae;
+    margin-left: 20px;
+}

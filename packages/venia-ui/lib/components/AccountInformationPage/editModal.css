@@ -1,0 +1,18 @@
+.errorContainer {
+    padding-bottom: 1rem;
+}
+
+.editAccountModalBody {
+    padding: 30px 20px;
+}
+
+.editAccountModalBody>div:first-child {
+    overflow-y: auto;
+}
+
+@media (max-width: 960px) {
+    .editAccountModalBody {
+        overflow: auto;
+        padding-bottom: 0;
+    }
+}

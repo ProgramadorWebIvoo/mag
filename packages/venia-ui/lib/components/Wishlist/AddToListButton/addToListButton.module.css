@@ -1,0 +1,33 @@
+.root_notselected {
+    /* --selectedColor: rgb(var(--venia-global-color-green-700));
+    --fill: var(--selectedColor);
+    --stroke: var(--selectedColor); */
+}
+
+.root_notselected svg {
+    /* stroke: var(--venia-global-color-green-700); */
+    /* --selectedColor: rgb(var(--venia-global-color-green-700)); */
+    /* --fill: var(--selectedColor);  */
+    /* stroke: var(--selectedColor);
+    fill: #FFF; */
+    --selectedColor: rgb(var(--venia-global-color-green-100));
+    fill: #FFF;;
+    stroke: #707779;
+    display: block;
+    width: 20px;
+    height: 16px;
+}
+
+.root_selected {
+    --selectedColor: rgb(var(--venia-global-color-green-700));
+    fill: var(--selectedColor);
+    stroke: var(--selectedColor);
+}
+
+.root_selected svg {
+    stroke: var(--venia-global-color-green-700);
+    fill: var(--selectedColor);
+    display: block;
+    width: 20px;
+    height: 16px;
+}

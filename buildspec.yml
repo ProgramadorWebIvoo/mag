@@ -1,0 +1,47 @@
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      nodejs: 16
+    commands:
+      - echo check node, npm, yarn versions....
+      - node -v
+      - npm -v
+      - yarn -v
+  pre_build:
+    commands:
+      ### export the env variables
+      - echo Adding package/venia-concept/.env file....
+      - echo MAGENTO_BACKEND_URL=${MAGENTO_BACKEND_URL} >> packages/venia-concept/.env
+      - echo MAGENTO_BACKEND_EDITION=${MAGENTO_BACKEND_EDITION} >> packages/venia-concept/.env
+      - echo IMAGE_OPTIMIZING_ORIGIN=${IMAGE_OPTIMIZING_ORIGIN} >> packages/venia-concept/.env
+      - echo IMAGE_SERVICE_CACHE_EXPIRES=${IMAGE_SERVICE_CACHE_EXPIRES} >> packages/venia-concept/.env
+      - echo CHECKOUT_BRAINTREE_TOKEN=${CHECKOUT_BRAINTREE_TOKEN} >> packages/venia-concept/.env
+      - cat packages/venia-concept/.env
+      ### install dependencies
+      - echo Installing source NPM dependencies....
+      - yarn install
+      ### deleting line 15 & 16 from node_modules/slick-carousel/slick/slick-theme.css
+      - echo Updating "node_modules/slick-carousel/slick/slick-theme.css" File 
+      - sed -i '15d;16d' node_modules/slick-carousel/slick/slick-theme.css 
+      ### updating packages/venia-concept/src/index.js 
+      - find="('/graphql', location.origin)"
+      - replace="('${MAGENTO_BACKEND_URL}/graphql')"
+      - sed -i "s+$find+$replace+g" packages/venia-concept/src/index.js
+      ### print updated data from packages/venia-concept/src/index.js
+      - sed -n '20,30p' packages/venia-concept/src/index.js
+  build:
+    commands:
+      - echo Build started on `date`
+      - yarn run build
+      - cp packages/venia-concept/dist/venia-static/favicon.ico packages/venia-concept/dist/
+      - cp packages/venia-concept/dist/venia-static/manifest.json packages/venia-concept/dist/
+      - cp packages/venia-concept/dist/venia-static/robots.txt packages/venia-concept/dist/
+      - ls -al packages/venia-concept/dist/
+
+# Include only the files required for your application to run.
+artifacts:
+  files:
+    - '**/*'
+  base-directory: 'packages/venia-concept/dist'
+  name: ${PIPELINE_NAME}-$(date +%Y%m%d-%H%M%S).zip

@@ -1,0 +1,21 @@
+.root {
+    align-items: center;
+    background-color: var(--venia-white);
+    display: grid;
+    height: 7rem;
+    row-gap: 0.25rem;
+    justify-items: center;
+    align-content: center;
+    position: relative;
+}
+
+.root_dark {
+    align-items: center;
+    background-color: var(--venia-black);
+    display: grid;
+    height: 7rem;
+    row-gap: 0.25rem;
+    justify-items: center;
+    align-content: center;
+    position: relative;
+}

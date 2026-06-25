@@ -1,0 +1,57 @@
+.main
+{
+    margin: auto;
+    height: 100%;
+}
+
+
+
+.search
+{
+    margin: auto;
+  width: 100%;
+
+  padding: 10px 0;
+}
+
+
+.MegaMenuSearch
+{
+    margin: auto;
+    align-items: center;
+   width: auto;
+    border: 1px solid black;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 15px;
+}
+.MegaMenulist {
+
+padding-top:20px;
+    margin: auto;
+
+}
+
+.listofitem{
+    text-align: center;
+    font-size: 20px;
+    color: gray;
+    border-bottom: 1px solid gray;
+    padding-bottom: 15px;
+}
+
+.listofitem:last-child {
+    border: none;
+  }
+  .search1
+  {
+    display: none;
+  }
+  @media (max-width: 960px) {
+    .MegaMenuSearch {
+        border: 0;
+        margin-left: 0;
+        margin-right: 0;
+        border-radius: 0;
+    }
+  }

@@ -1,0 +1,54 @@
+.productsTitle {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #242b2d;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.productsTitle_dark {
+    font-size: 2rem;
+    font-weight: bold;
+    color: rgb(var(--venia-white));
+    text-align: center;
+    margin-top: 20px;
+}
+
+.myproductsList {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 50px;
+}
+
+.productsDescription a {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.productsImage {
+    width: 80px;
+    height: 80px;
+    border-radius: 16px;
+}
+
+.productShortDetails {
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+}
+
+.productsDescription h2 {
+    font-weight: bold;
+}
+
+.productsDescription:hover h2 {
+    color: rgb(var(--venia-global-color-green-700));
+}
+
+@media (max-width: 767px) {
+    .myproductsList {
+        grid-template-columns: 1fr;
+    }
+}

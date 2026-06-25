@@ -1,0 +1,27 @@
+.megaMenuItem {
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+.megaMenuLink {
+    align-items: center;
+    display: inline-flex;
+    min-height: 5rem;
+}
+
+.megaMenuLinkActive {
+    composes: megaMenuLink;
+    color: #00a86b;
+}
+
+.megaMenuItem:hover,
+.megaMenuItem:focus {
+    display: flex;
+    color: #00a86b;
+
+}
+
+.megaMenuItem:hover .megaMenuLink,
+.megaMenuItem:focus .megaMenuLink {
+    color: #00a86b;
+}

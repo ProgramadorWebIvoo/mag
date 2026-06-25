@@ -1,0 +1,59 @@
+.root {
+    display: block;
+    line-height: 1rem;
+    text-align: center;
+    width: 6rem;
+}
+
+.imageContainer {}
+
+.image {
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgb(var(--venia-global-color-border));
+    display: block;
+    height: 5rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.image_empty {
+    composes: image;
+}
+
+.name {
+    display: block;
+}
+
+@media (max-width: 960px) {
+    .root {
+        width: auto;
+        display: flex;
+        align-items: center;
+        background: #f7f7f7;
+        margin: 6px 0;
+        border-radius: 6px;
+        padding: 10px;
+    }
+
+    .root_dark {
+        width: auto;
+        display: flex;
+        align-items: center;
+        background: var(--venia-dark-input);
+        margin: 6px 0;
+        border-radius: 6px;
+        padding: 10px;
+    }
+
+    .image {
+        box-shadow: none;
+        height: auto;
+        max-width: 100%;
+        border-radius: 0;
+    }
+
+    .imageContainer {
+        width: 30px;
+        margin-right: 10px;
+    }
+}

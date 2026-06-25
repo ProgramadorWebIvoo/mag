@@ -1,0 +1,17 @@
+.root {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 1rem;
+    composes: gap-x-xs from global;
+    composes: gap-y-md from global;
+    composes: grid from global;
+
+    composes: xs_gap-x-md from global;
+    composes: xs_gap-y-md from global;
+
+}
+@media (max-width: 960px) {
+    .root {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

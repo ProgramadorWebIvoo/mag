@@ -1,0 +1,42 @@
+.root,
+.root_dark {
+    position: relative;
+    z-index: 1;
+}
+
+.root {
+    color: rgb(var(--venia-global-color-text));
+    background-color: rgb(var(--venia-global-color-background));
+}
+
+.root_dark {
+    background-color: rgb(var(--venia-global-color-background-dark-body));
+}
+
+.root_dark,
+.root_dark button,
+.root_dark h1,
+.root_dark h2,
+.root_dark h3,
+.root_dark h4 {
+    color: rgb(var(--venia-global-color-text-dark));
+}
+
+.root_masked {
+    composes: root;
+}
+
+.root_masked_dark {
+    composes: root_dark;
+}
+
+.page {
+    margin: 0 auto;
+    max-width: var(--venia-global-maxWidth);
+    min-height: 40rem;
+    padding: 0 1rem 2rem;
+}
+
+.page_masked {
+    composes: page;
+}

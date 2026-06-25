@@ -1,0 +1,246 @@
+@import './tokens.css';
+
+:global(*) {
+    box-sizing: border-box;
+}
+
+:global(html) {
+    background-color: rgb(var(--venia-global-color-gray-50));
+    font-size: 100%;
+    font-weight: var(--venia-global-fontWeight-normal);
+    line-height: var(--venia-global-lineHeight-100);
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+}
+
+/*
+ * Lock the window's scroll position while an overlay is active.
+ * Has no effect in iOS Safari.
+ * https://bugs.webkit.org/show_bug.cgi?id=153852
+ *
+ * :global(html[data-scroll-lock='true'] body) {
+ *   overflow: hidden ;
+ * }
+ */
+
+@media (max-width: 960px) {
+    :global(html[data-scroll-lock='true'] body) {
+        overflow: hidden;
+    }
+
+    html[data-scroll-lock='true'],
+    html[data-scroll-lock='true'] body {
+        height: 100%;
+        overflow: hidden;
+        position: fixed;
+        width: 100%;
+    }
+}
+
+/*Added for prevent scroll on body when open modal for mobile only*/
+/* html[data-scroll-lock='true'],
+html[data-scroll-lock='true'] body {
+    height: 100%;
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+} */
+
+:global(body),
+:global(button),
+:global(input),
+:global(select),
+:global(textarea) {
+    /* color: rgb(var(--venia-global-color-text)); */
+    font-family: var(--venia-global-fontFamily-sansSerif);
+}
+
+:global(body) {
+    background-color: rgb(var(--venia-global-color-gray-50));
+    margin: 0;
+    padding: 0;
+}
+
+:global(h1),
+:global(h2),
+:global(h3),
+:global(h4),
+:global(h5),
+:global(h6) {
+    font-size: var(--venia-global-fontSize-200);
+    font-weight: var(--venia-global-fontWeight-normal);
+    margin: 0;
+}
+
+:global(h1) {
+    font-family: var(--venia-global-fontFamily-sansSerif);
+    font-size: var(--venia-global-fontSize-800);
+    color: #242b2d;
+    font-weight: var(--venia-global-fontWeight-bold);
+}
+
+:global(h2) {
+    font-size: var(--venia-global-fontSize-400);
+}
+
+:global(h3) {
+    font-family: var(--venia-global-fontFamily-sansSerif);
+    font-weight: var(--venia-global-fontWeight-bold);
+}
+
+:global(a) {
+    color: currentColor;
+    text-decoration: none;
+}
+
+:global(a:hover) {
+    color: rgb(var(--venia-brand-color-1-700));
+}
+
+
+:global(p) {
+    margin: 0;
+}
+
+:global(dl),
+:global(ol),
+:global(ul) {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+:global(dd),
+:global(dt) {
+    margin: 0;
+}
+
+:global(button) {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font-size: 100%;
+    padding: 0;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-appearance: none;
+}
+
+:global(button:disabled) {
+    cursor: default;
+    touch-action: none;
+}
+
+:global(.slick-slider .slick-next) {
+    right: 0;
+}
+
+:global(.slick-slider .slick-prev) {
+    left: 0;
+}
+
+:global(.priceContainer) {
+    position: relative;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    color: #242b2d;
+    margin-top: 8px;
+}
+
+:global(.priceContainer_dark) {
+    position: relative;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    color: var(--venia-white);
+    margin-top: 8px;
+}
+
+:global(.productName) {
+    font-family: var(--venia-global-fontFamily-sansSerif);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    color: #242b2d;
+    height: 56px;
+    margin-top: 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+:global(.productName_dark) {
+    font-family: var(--venia-global-fontFamily-sansSerif);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    color: var(--venia-white);
+    height: 56px;
+    margin-top: 8px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+@media (max-width: 960px) {
+    :global(.productName) {
+        font-size: 16px;
+        line-height: 24px;
+        /* height: 48px; */
+    }
+
+    :global(.priceContainer) {
+        font-size: 16px;
+        line-height: 24px;
+    }
+}
+
+/* Custom CSS Updated */
+:global(.slick-slider) {
+    margin-left: -12px;
+    margin-right: -12px;
+}
+
+:global(button) {
+    outline: none;
+}
+
+:global(.miniContainer) {
+    max-width: 580px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+:global(.miniContainer .title) {
+    font-size: 44px;
+    line-height: 40px;
+    letter-spacing: -0.01em;
+    font-weight: bold;
+}
+
+@media (max-width: 767px) {
+    :global(.miniContainer .title) {
+        font-size: 32px;
+    }
+}
+
+:global(header::before) {
+    content: "";
+    position: fixed;
+    inset: 0;
+    top: 80px;
+    background-color: rgba(36, 43, 45, 0.65);
+    height: 100%;
+    width: 100%;
+    z-index: 0;
+    display: none;
+}
+
+:global(header.active::before) {
+    display: block;
+}

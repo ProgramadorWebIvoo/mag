@@ -1,0 +1,114 @@
+.root {}
+
+.images {
+    display: grid;
+    grid-template-areas: 'main';
+    margin-bottom: 0.65rem;
+}
+
+.imageContainer {
+    grid-area: main;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.image {
+    display: block;
+    height: auto;
+    opacity: 1;
+    transition-duration: 512ms;
+    transition-property: opacity, visibility;
+    transition-timing-function: ease-out;
+    visibility: visible;
+    width: 100%;
+}
+
+.imagePlaceholder {
+    composes: image;
+    background-color: rgb(var(--venia-global-color-gray));
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+}
+
+.name,
+.price {
+    margin: 0.5rem 0;
+    min-height: 1rem;
+    height: auto;
+}
+
+.name {
+    composes: productName from global;
+}
+
+.name_dark {
+    composes: productName_dark from global;
+}
+
+.price {
+    composes: priceContainer from global;
+}
+
+.price_dark {
+    composes: priceContainer_dark from global;
+}
+
+/* state: pending */
+
+.root_pending {
+    composes: root;
+}
+
+.image_pending {
+    composes: image;
+    background-color: rgb(var(--venia-global-color-gray));
+}
+
+.images_pending {
+    composes: images;
+}
+
+.name_pending {
+    composes: name;
+    background-color: rgb(var(--venia-global-color-gray));
+}
+
+.price_pending {
+    composes: price;
+    background-color: rgb(var(--venia-global-color-gray));
+    width: 3rem;
+}
+
+.wishlistContainer {
+    position: relative;
+}
+
+.wishlistContainer .name {
+    text-overflow: initial;
+    overflow: initial;
+    -webkit-line-clamp: initial;
+}
+
+.wishListButton {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 32px;
+    height: 32px;
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 480px) {
+    .wishListButton {
+        top: 8px;
+        Left: 8px;
+    }
+}

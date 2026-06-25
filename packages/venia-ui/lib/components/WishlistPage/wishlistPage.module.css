@@ -1,0 +1,50 @@
+.root {
+    composes: gap-y-xs from global;
+    composes: grid from global;
+    composes: pl-sm from global;
+    composes: pr-sm from global;
+    composes: py-md from global;
+
+    composes: lg_gap-y-md from global;
+    composes: lg_px-lg from global;
+    padding: 1rem 0;
+}
+
+.heading {
+    composes: font-bold from global;
+    composes: font-serif from global;
+    composes: justify-self-center from global;
+    composes: pb-xs from global;
+
+    composes: lg_pb-0 from global;
+    color: rgb(var(--venia-global-color-text));
+    padding-bottom: 1rem;
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1.375rem;
+    text-align: center;
+
+}
+
+@media (max-width: 767px) {
+    .heading {
+        padding-bottom: 0;
+        font-size: 24px;
+    }
+}
+
+.errorContainer {
+    composes: justify-self-center from global;
+}
+
+.fetchError {
+    composes: border-l-4 from global;
+    composes: border-solid from global;
+    composes: border-error from global;
+    composes: font-semibold from global;
+    composes: pl-xs from global;
+    composes: pr-0 from global;
+    composes: py-2.5 from global;
+    composes: text-error from global;
+    composes: text-sm from global;
+}

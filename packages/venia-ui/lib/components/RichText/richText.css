@@ -1,0 +1,44 @@
+.root {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    padding: 0 0.5rem;
+}
+
+.root_dark {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    padding: 0 0.5rem;
+    color: var(--venia-white);
+}
+
+.root p {
+    margin: 0 0 1rem;
+}
+
+.root_dark p {
+    margin: 0 0 1rem;
+}
+
+.root ul {
+    list-style-type: disc;
+    margin: 0 0 1rem;
+    padding-left: 2.5rem;
+}
+
+.root_dark ul {
+    list-style-type: disc;
+    margin: 0 0 1rem;
+    padding-left: 2.5rem;
+}
+
+@media (max-width: 767px) {
+    .root {
+        line-height: 1.5rem;
+        letter-spacing: 0.005em;
+    }
+
+    .root_dark {
+        line-height: 1.5rem;
+        letter-spacing: 0.005em;
+    }
+}

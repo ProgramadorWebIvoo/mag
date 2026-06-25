@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`returns loading placeholder option 1`] = `
+Object {
+  "cities": Array [
+    Object {
+      "label": "Loading Cities...",
+      "value": "",
+    },
+  ],
+  "loading": true,
+}
+`;
+
+exports[`returns sorted data 1`] = `
+Object {
+  "cities": Array [
+    Object {
+      "label": "AN",
+      "value": "AN",
+    },
+    Object {
+      "label": "France",
+      "value": "FR",
+    },
+    Object {
+      "label": "Netherlands",
+      "value": "NL",
+    },
+    Object {
+      "label": "United States",
+      "value": "US",
+    },
+  ],
+  "loading": false,
+}
+`;

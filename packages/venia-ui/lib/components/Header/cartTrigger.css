@@ -1,0 +1,63 @@
+.counter {
+    top: 0;
+    position: absolute;
+    left: 2rem;
+    font-weight: 600;
+    box-sizing: border-box;
+    padding: 0 0.25rem;
+    background-color: rgb(var(--venia-brand-color-1-700));
+    border-radius: 100px;
+    color: rgb(var(--venia-global-color-background));
+    line-height: 1.25rem;
+    min-width: 1.25rem;
+    font-size: 0.8125rem;
+}
+
+.trigger {
+    composes: root from '../clickable.css';
+    align-content: center;
+    display: flex;
+    height: 44px;
+    justify-content: center;
+    min-width: 44px;
+    position: relative;
+    z-index: 1;
+    background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.03388 9.76634C3.15587 8.20486 4.45854 7 6.02477 7H17.9752C19.5415 7 20.8441 8.20486 20.9661 9.76634L21.7474 19.7663C21.8836 21.51 20.5054 23 18.7565 23H5.24352C3.49456 23 2.11641 21.51 2.25263 19.7663L3.03388 9.76634Z' fill='%23BCC1C3'/%3E%3Cpath d='M17 11V7C17 4.23858 14.7614 2 12 2V2C9.23858 2 7 4.23858 7 7V11' stroke='%23DCDFE0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.trigger:hover {
+    background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.03388 9.76634C3.15587 8.20486 4.45854 7 6.02477 7H17.9752C19.5415 7 20.8441 8.20486 20.9661 9.76634L21.7474 19.7663C21.8836 21.51 20.5054 23 18.7565 23H5.24352C3.49456 23 2.11641 21.51 2.25263 19.7663L3.03388 9.76634Z' fill='%2300A86B'/%3E%3Cpath d='M17 11V7C17 4.23858 14.7614 2 12 2V2C9.23858 2 7 4.23858 7 7V11' stroke='%2366CBA6' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+
+.triggerContainer {
+    align-items: center;
+    display: grid;
+    /* The full height of the site header minus (box shadow height * 2). */
+    height: calc(5rem - 8px);
+}
+
+.triggerContainer_open {
+    composes: triggerContainer;
+    box-shadow: 0 4px rgb(var(--venia-brand-color-1-700));
+}
+
+.link {
+    composes: trigger;
+    display: none;
+}
+
+/*
+ * Mobile-specific styles.
+ */
+@media (max-width: 960px) {
+    .triggerContainer {
+        display: none;
+    }
+
+    .link {
+        display: flex;
+    }
+}

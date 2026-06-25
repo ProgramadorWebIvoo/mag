@@ -1,0 +1,34 @@
+.root {
+    display: grid;
+    grid-auto-flow: row;
+    justify-content: stretch;
+    row-gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+.link,
+.link_dark {
+    composes: root from '../LinkButton/linkButton.css';
+    justify-content: start;
+    text-decoration: none;
+}
+
+.link {
+    color: rgb(var(--venia-global-color-gray-700));
+}
+
+.link_dark {
+    color: rgb(var(--venia-global-color-text-dark));
+}
+
+/* .link:hover,
+.link_dark:hover {
+    color: rgb(var(--venia-global-color-gray-600));
+} */
+
+.signOut {
+    composes: link;
+
+    border-top: 2px solid rgb(var(--venia-global-color-gray));
+    padding-top: 1rem;
+}
